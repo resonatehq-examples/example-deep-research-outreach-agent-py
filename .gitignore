@@ -1,0 +1,9 @@
+.venv/
+agent-workspace/
+.env
+__pycache__/
+*.pyc
+.uv/
+dist/
+*.egg-info/
+recovery-demo-state/

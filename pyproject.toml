@@ -1,0 +1,24 @@
+[project]
+name = "deep-research-outreach-agent"
+version = "0.1.0"
+description = "A long-running deep-research + outreach agent with durable bash and RPC tools, built on the Resonate Python SDK"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+    "resonate-sdk>=0.7.0",
+    "anthropic>=0.49.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+tools-worker = "src.tools_worker:main"
+agent-worker = "src.agent:main"
+invoke = "src.invoke:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
